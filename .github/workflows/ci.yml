@@ -53,8 +53,8 @@ jobs:
 
       - name: Smoke test
         run: |
-          curl --fail --silent --show-error https://localhost:8000/health
-          curl --fail --silent --show-error https://localhost:8000/ready
+          curl --fail --silent --show-error http://localhost:8000/health
+          curl --fail --silent --show-error http://localhost:8000/ready
       
       - name: Logs em caso de falha
         if: failure()
