@@ -35,7 +35,7 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Build da Imagem
-        uses: docker build -t tasks-api:ci .
+        run: docker build -t tasks-api:ci .
 
       - name: Scan de Vulnerabilidade
         uses: aquasecurity/trivy-action@57a97c7e7821a5776cebc9bb87c984fa69cba8f1
